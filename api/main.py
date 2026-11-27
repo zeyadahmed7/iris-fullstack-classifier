@@ -76,6 +76,6 @@ def predict(payload: PredictRequest):
             )
 
     return {"prediction": {
-        "class_id ": prediction[0],
+        "class_id": prediction[0],
         "class_name": ["setosa", "versicolor", "virginica"][prediction[0]],
     }}
